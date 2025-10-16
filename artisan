@@ -1,0 +1,4 @@
+#!/usr/bin/env php
+<?php
+// Minimal artisan stub - real artisan comes from laravel/framework via composer
+echo "This is a project scaffold. Run `composer install` to get full artisan and framework files.\n";

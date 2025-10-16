@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "Mini Issue Tracker API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List issues with comments count",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/api/issues/sample-report",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "issues",
+            "sample-report"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create issue (transaction)",
+      "request": {
+        "method": "POST",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"project_id\": 1,\n  \"title\": \"Test\",\n  \"code\": \"t-1\",\n  \"reporter_id\": 1\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/issues/create-transaction",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "issues",
+            "create-transaction"
+          ]
+        }
+      }
+    }
+  ]
+}
